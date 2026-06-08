@@ -1,7 +1,7 @@
 <html><head></head><body><h1>Baton — Developer Wiki</h1>
 <p><strong>Baton</strong> (<code>baton-issue-tracker</code>) is a terminal-first issue tracker designed for AI software engineering workflows. It provides a structured interface for human supervisors to manage, track, and approve tasks performed by autonomous AI agents.</p>
 <blockquote>
-<p><strong>npm:</strong> <code>baton-issue-tracker</code> · <strong>Latest:</strong> v1.14.3 · <strong>Node:</strong> ≥ 22.0.0<br>
+<p><strong>npm:</strong> <code>baton-issue-tracker</code> · <strong>Latest:</strong> v1.14.6 · <strong>Node:</strong> ≥ 22.0.0<br>
 <strong>Repo:</strong> <code>cse110-sp26-group4/cse110-sp26-group4</code></p>
 </blockquote>
 <hr>
